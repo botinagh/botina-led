@@ -1,1 +1,1 @@
-{"v": 1, "at": 1796621501651, "name": "Test 126", "dev": "laptop", "src": "load", "beats": 4, "hq": true, "code": "9.4.1.126.20.126", "pads": [{"id": "b-swipe", "bpm": 126, "slot": 1, "L": 1.92}, {"id": "n-trace", "bpm": 126, "slot": 2, "L": 4.28}, null, null, null, null, null, null, null]}
+{"v":1,"at":1796621501651,"name":"Test 126","dev":"laptop","src":"load","beats":4,"hq":true,"code":"9.4.1.126.20.126","pads":[{"id":"b-swipe","bpm":126,"slot":1,"L":1.92},{"id":"n-trace","bpm":126,"slot":2,"L":4.28},null,null,null,null,null,null,null]}
